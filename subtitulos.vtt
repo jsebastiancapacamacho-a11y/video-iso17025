@@ -1,0 +1,1252 @@
+WEBVTT
+
+00:00.646 --> 00:05.800
+Norma ISO/IEC 17025 y criterios
+del SAE, validación de métodos,
+
+00:05.820 --> 00:07.669
+incertidumbre y metrología.
+
+00:08.116 --> 00:11.477
+Laboratorio de Control de
+Calidad de Refinería Esmeraldas.
+
+00:13.436 --> 00:14.713
+Primera parte.
+
+00:15.149 --> 00:17.170
+La norma y los criterios del SAE.
+
+00:19.106 --> 00:22.646
+La norma ISO/IEC 17025
+tiene los requisitos
+
+00:22.666 --> 00:25.095
+para que un laboratorio
+demuestre tres cosas:
+
+00:25.115 --> 00:28.865
+que es competente, que es imparcial
+y que opera de forma coherente.
+
+00:29.312 --> 00:31.479
+Con esa norma, el Servicio de Acreditación
+
+00:31.499 --> 00:33.749
+Ecuatoriano evalúa al laboratorio.
+
+00:35.696 --> 00:38.370
+Los requisitos van del
+capítulo cuatro al ocho.
+
+00:38.817 --> 00:39.701
+Generales:
+
+00:39.721 --> 00:41.811
+imparcialidad y confidencialidad.
+
+00:42.262 --> 00:43.238
+De estructura:
+
+00:43.258 --> 00:45.153
+quién responde por el laboratorio.
+
+00:45.593 --> 00:46.603
+De recursos:
+
+00:46.623 --> 00:50.156
+personal, instalaciones,
+equipos y trazabilidad.
+
+00:50.607 --> 00:51.537
+De proceso:
+
+00:51.557 --> 00:53.601
+desde la solicitud hasta el informe.
+
+00:54.052 --> 00:55.498
+Y del sistema de gestión:
+
+00:55.518 --> 00:58.649
+documentos, riesgos, auditorías y mejora.
+
+01:00.586 --> 01:02.821
+Ser imparcial es trabajar con objetividad,
+
+01:02.841 --> 01:05.812
+sin que un conflicto de
+interés afecte los resultados.
+
+01:06.259 --> 01:08.872
+El laboratorio identifica sus
+riesgos de forma continua
+
+01:08.892 --> 01:12.699
+y no permite presiones comerciales,
+financieras ni de otro tipo.
+
+01:13.150 --> 01:16.568
+Quien pueda estar en un conflicto
+lo informa al Jefe de Laboratorio.
+
+01:18.516 --> 01:22.311
+La información que se obtiene o se crea
+en el laboratorio es confidencial.
+
+01:22.758 --> 01:25.406
+Se protege con un acuerdo
+legalmente ejecutable,
+
+01:25.426 --> 01:27.138
+que firma todo el personal.
+
+01:27.589 --> 01:29.412
+Si una ley obliga a revelarla,
+
+01:29.432 --> 01:32.529
+se notifica al cliente,
+salvo que la ley lo prohíba.
+
+01:32.969 --> 01:36.158
+La identidad de quien presenta
+una queja también se reserva.
+
+01:38.106 --> 01:40.467
+Cada función tiene
+requisitos de competencia:
+
+01:40.487 --> 01:45.393
+educación, formación, conocimiento
+técnico, habilidades y experiencia.
+
+01:45.828 --> 01:49.013
+Con eso se autoriza a la persona
+para actividades específicas,
+
+01:49.033 --> 01:53.138
+como validar métodos, analizar
+resultados o autorizar informes.
+
+01:55.076 --> 01:57.269
+El SAE pide una formación mínima.
+
+01:57.704 --> 02:01.202
+Los técnicos, en la norma 17025.
+
+02:01.642 --> 02:04.633
+La autoridad técnica,
+además, en incertidumbre,
+
+02:04.653 --> 02:07.372
+validación de métodos y metrología básica.
+
+02:07.823 --> 02:10.379
+Quien mantiene el sistema
+de gestión, en la norma,
+
+02:10.399 --> 02:13.656
+en auditorías internas y en
+sistemas de gestión de calidad.
+
+02:15.596 --> 02:17.293
+La temperatura, la humedad,
+
+02:17.313 --> 02:20.204
+el polvo o la vibración
+pueden cambiar un resultado.
+
+02:20.651 --> 02:22.795
+Por eso las condiciones
+ambientales se miden todos
+
+02:22.815 --> 02:25.946
+los días y se registran
+en el formato FO-20.
+
+02:26.397 --> 02:29.205
+Si hay una desviación, se
+suspende la actividad,
+
+02:29.225 --> 02:31.406
+se anota y se avisa al supervisor.
+
+02:33.356 --> 02:35.743
+Antes de ensayar se revisa la solicitud.
+
+02:36.190 --> 02:38.349
+Los requisitos deben estar claros.
+
+02:38.800 --> 02:41.726
+El laboratorio debe tener
+capacidad y recursos.
+
+02:42.177 --> 02:45.240
+Y el método debe servir para
+lo que necesita el cliente.
+
+02:45.691 --> 02:49.670
+Si él pide un método inapropiado
+o desactualizado, se le informa.
+
+02:51.626 --> 02:54.666
+Cada muestra lleva un código
+que no se confunde con otro.
+
+02:55.113 --> 02:57.947
+En este ejemplo, la erre
+es muestra de rutina.
+
+02:58.387 --> 03:01.106
+Sigue la unidad operativa, HDS.
+
+03:01.557 --> 03:04.403
+Luego el producto, en este caso, diésel.
+
+03:04.843 --> 03:07.024
+El año, 2026.
+
+03:07.476 --> 03:09.497
+El número del día, quince.
+
+03:09.937 --> 03:11.672
+Y el turno, dos.
+
+03:13.616 --> 03:17.503
+Al recibir la muestra se revisan la
+etiqueta, el envase y el volumen.
+
+03:17.938 --> 03:22.112
+Si algo no cumple, se registra y se
+consulta al cliente antes de seguir.
+
+03:22.552 --> 03:25.348
+Si él pide que se ensaye así,
+el informe lleva un descargo
+
+03:25.368 --> 03:29.049
+de responsabilidad que indica qué
+resultados pueden verse afectados.
+
+03:30.996 --> 03:34.608
+Los datos se anotan en el momento,
+con la fecha y el responsable.
+
+03:35.044 --> 03:38.252
+Para corregir uno, se cruza con
+una línea, se escribe el dato
+
+03:38.272 --> 03:42.010
+correcto y se ponen las iniciales,
+la fecha y lo que se corrigió.
+
+03:42.461 --> 03:45.135
+El dato original siempre
+debe poder leerse.
+
+03:47.076 --> 03:50.139
+La validez de los resultados
+se vigila de dos formas.
+
+03:50.586 --> 03:53.576
+Dentro del laboratorio, con
+materiales de referencia,
+
+03:53.596 --> 03:57.369
+gráficos de control, repetición
+de ensayos y muestras ciegas.
+
+03:57.820 --> 04:01.890
+Y frente a otros laboratorios, con
+ensayos de aptitud y comparaciones.
+
+04:02.342 --> 04:06.389
+Si un dato no cumple el criterio, se
+actúa antes de informar resultados.
+
+04:08.346 --> 04:10.375
+El informe identifica al laboratorio,
+
+04:10.395 --> 04:13.687
+al cliente, la muestra,
+el método y las fechas.
+
+04:14.134 --> 04:16.151
+Da los resultados con
+sus unidades y aclara
+
+04:16.171 --> 04:18.639
+que corresponden solo
+a la muestra ensayada.
+
+04:19.090 --> 04:22.268
+Los ensayos no acreditados
+se marcan con un asterisco.
+
+04:22.719 --> 04:26.549
+Al final constan el nombre, el cargo
+y la firma de quien lo autoriza.
+
+04:28.506 --> 04:30.752
+Si algo no cumple el
+procedimiento o lo acordado
+
+04:30.772 --> 04:33.446
+con el cliente, es un trabajo no conforme.
+
+04:33.893 --> 04:35.819
+Se detiene el trabajo cuando hace falta,
+
+04:35.839 --> 04:39.760
+se evalúa el impacto en resultados
+anteriores y se decide si es aceptable.
+
+04:40.200 --> 04:43.011
+Si es necesario, se notifica al cliente.
+
+04:43.463 --> 04:46.949
+Y si puede volver a ocurrir,
+se toman acciones correctivas.
+
+04:48.906 --> 04:53.503
+El SAE precisa cómo cumplir la
+norma en su documento CR GA01.
+
+04:53.950 --> 04:56.276
+Los métodos normalizados
+se verifican con datos
+
+04:56.296 --> 04:58.569
+experimentales del propio laboratorio.
+
+04:59.009 --> 05:01.980
+La validación usa al menos
+tres niveles del rango.
+
+05:02.420 --> 05:05.312
+Los registros se guardan
+cinco años como mínimo.
+
+05:05.751 --> 05:08.032
+Y la auditoría interna y la
+revisión por la dirección
+
+05:08.052 --> 05:10.760
+se hacen al menos una vez cada doce meses.
+
+05:12.716 --> 05:14.107
+Segunda parte.
+
+05:14.543 --> 05:16.312
+Validación de métodos.
+
+05:18.266 --> 05:20.562
+Validar y verificar no es lo mismo.
+
+05:21.009 --> 05:25.030
+Se valida un método no normalizado,
+uno desarrollado por el laboratorio,
+
+05:25.050 --> 05:28.719
+o uno normalizado que se modifica
+o se usa fuera de su alcance.
+
+05:29.159 --> 05:33.512
+Se verifica un método normalizado,
+como los de ASTM, antes de ponerlo
+
+05:33.532 --> 05:35.412
+en uso, para comprobar que aquí se logra
+
+05:35.432 --> 05:37.545
+el desempeño que el método declara.
+
+05:39.486 --> 05:42.785
+Según la guía Eurachem, primero
+se define el requisito:
+
+05:42.805 --> 05:45.342
+qué debe lograr el método
+para el uso previsto.
+
+05:45.777 --> 05:48.829
+Después se evalúan sus
+características de desempeño.
+
+05:49.269 --> 05:51.324
+Luego se comparan con el requisito.
+
+05:51.764 --> 05:54.392
+Si cumple, se declara apto para el uso.
+
+05:54.832 --> 05:58.112
+Si no cumple, se mejora el
+método o se busca otro.
+
+06:00.056 --> 06:02.375
+El trabajo empieza con un plan escrito.
+
+06:02.810 --> 06:05.057
+Indica qué características
+se van a evaluar,
+
+06:05.077 --> 06:08.060
+con qué experimentos y con
+qué criterio de aceptación.
+
+06:08.499 --> 06:10.860
+Al terminar, el informe
+reúne los resultados
+
+06:10.880 --> 06:13.783
+y declara si el método es
+apto para el uso previsto.
+
+06:14.234 --> 06:16.393
+Todos esos registros se conservan.
+
+06:18.326 --> 06:21.145
+Las características que más
+se evalúan son selectividad,
+
+06:21.165 --> 06:23.388
+límites de detección y de cuantificación,
+
+06:23.408 --> 06:28.131
+intervalo de trabajo, sensibilidad,
+veracidad, precisión y robustez.
+
+06:30.086 --> 06:33.526
+La selectividad indica si el
+método mide solo lo que interesa.
+
+06:33.974 --> 06:36.449
+Para evaluarla, se agrega
+a la muestra una posible
+
+06:36.469 --> 06:39.223
+interferencia y se observa
+si el resultado cambia.
+
+06:39.674 --> 06:43.664
+Una interferencia puede aumentar o
+disminuir la señal, y producir sesgo.
+
+06:45.616 --> 06:48.206
+Para evaluar la calibración
+se miden el blanco y de seis
+
+06:48.226 --> 06:51.449
+a diez concentraciones,
+repartidas en el intervalo.
+
+06:51.884 --> 06:54.947
+El coeficiente de determinación
+no basta por sí solo.
+
+06:55.387 --> 06:57.477
+También se grafican los residuos.
+
+06:57.917 --> 07:01.758
+Si se reparten al azar alrededor
+de cero, la recta es adecuada.
+
+07:02.210 --> 07:04.528
+Si forman una curva, no lo es.
+
+07:06.476 --> 07:08.802
+Dos números resumen una serie de datos:
+
+07:08.822 --> 07:11.118
+el promedio y la desviación estándar.
+
+07:11.554 --> 07:14.018
+En este ejemplo, cinco
+resultados dan un promedio
+
+07:14.038 --> 07:17.479
+de 10,0 y una desviación de 0,16.
+
+07:17.930 --> 07:20.050
+El error estándar del
+promedio es la desviación
+
+07:20.070 --> 07:22.512
+dividida para la raíz del número de datos:
+
+07:22.532 --> 07:24.106
+0,07.
+
+07:26.036 --> 07:27.756
+La veracidad indica qué tan cerca está
+
+07:27.776 --> 07:29.808
+el promedio del valor de referencia.
+
+07:30.255 --> 07:32.262
+En la práctica se evalúa con el sesgo:
+
+07:32.282 --> 07:35.974
+el promedio de los resultados menos
+el valor del material de referencia.
+
+07:36.425 --> 07:39.671
+La precisión indica qué tan cerca
+están los resultados entre sí.
+
+07:40.123 --> 07:42.682
+Un método puede ser preciso y tener sesgo.
+
+07:44.616 --> 07:46.805
+El sesgo se evalúa de tres maneras:
+
+07:46.825 --> 07:49.793
+con un material de referencia, con
+una muestra a la que se agrega
+
+07:49.813 --> 07:53.139
+una cantidad conocida, o por
+comparación con otro método.
+
+07:53.575 --> 07:56.210
+El material que sirvió para
+calibrar no puede servir,
+
+07:56.230 --> 07:58.400
+a la vez, para evaluar el sesgo.
+
+08:00.366 --> 08:02.124
+Un ejemplo de recuperación.
+
+08:02.559 --> 08:04.123
+La muestra da veinte.
+
+08:04.574 --> 08:08.427
+Se agregan diez, y el
+resultado sube a 29,5.
+
+08:08.867 --> 08:11.800
+De los diez agregados se recuperaron 9,5:
+
+08:11.820 --> 08:13.475
+95 %.
+
+08:13.926 --> 08:17.126
+El criterio para aceptarlo
+se fija antes, en el plan.
+
+08:19.066 --> 08:21.465
+La precisión depende de las condiciones.
+
+08:21.912 --> 08:22.911
+Repetibilidad:
+
+08:22.931 --> 08:26.074
+el mismo analista, el mismo
+equipo y poco tiempo.
+
+08:26.514 --> 08:27.753
+Precisión intermedia:
+
+08:27.773 --> 08:31.923
+el mismo laboratorio, con distintos
+días, analistas o equipos.
+
+08:32.374 --> 08:33.522
+Reproducibilidad:
+
+08:33.542 --> 08:35.288
+laboratorios distintos.
+
+08:35.740 --> 08:39.386
+Eurachem propone de seis a quince
+réplicas por cada material.
+
+08:41.336 --> 08:43.949
+Para la precisión intermedia
+hay un diseño práctico:
+
+08:43.969 --> 08:46.711
+ocho días, con dos réplicas cada día.
+
+08:47.158 --> 08:50.232
+La diferencia entre las réplicas
+muestra la repetibilidad.
+
+08:50.684 --> 08:53.319
+La variación entre un día
+y otro se suma a ella,
+
+08:53.339 --> 08:55.715
+y así se obtiene la precisión intermedia.
+
+08:56.167 --> 08:58.909
+El cálculo se hace con
+un análisis de varianza.
+
+09:00.846 --> 09:03.997
+Con la desviación estándar se
+obtiene el límite de repetibilidad:
+
+09:04.017 --> 09:05.992
+2,8 por la desviación.
+
+09:06.428 --> 09:09.571
+En este ejemplo, el límite es 0,28.
+
+09:10.011 --> 09:13.817
+Dos resultados que difieren
+en 0,19 son aceptables.
+
+09:14.269 --> 09:18.763
+Si difieren en 0,39, superan
+el límite y se busca la causa.
+
+09:20.716 --> 09:23.973
+Con la misma fórmula se
+verifica un método normalizado.
+
+09:24.409 --> 09:26.667
+El límite de repetibilidad
+publicado se divide
+
+09:26.687 --> 09:29.521
+para 2,8 y da la desviación esperada.
+
+09:29.972 --> 09:34.283
+Si el límite es 0,56, la esperada es 0,20.
+
+09:34.734 --> 09:36.992
+El laboratorio obtuvo 0,15:
+
+09:37.012 --> 09:38.953
+logra el desempeño del método.
+
+09:40.906 --> 09:42.843
+En ensayos de trazas
+se hacen diez réplicas
+
+09:42.863 --> 09:45.800
+de un blanco o de una muestra
+de baja concentración.
+
+09:46.247 --> 09:49.596
+El límite de detección es tres
+veces la desviación estándar.
+
+09:50.036 --> 09:53.351
+El de cuantificación, por
+lo general, diez veces.
+
+09:53.802 --> 09:58.342
+Entre los dos, el analito se detecta,
+pero no se cuantifica con confianza.
+
+10:00.296 --> 10:03.942
+La robustez muestra cuánto resiste
+el método los cambios pequeños.
+
+10:04.390 --> 10:07.082
+Se varían a propósito
+factores como la temperatura,
+
+10:07.102 --> 10:10.142
+el tiempo o el volumen,
+y se mide el efecto.
+
+10:10.582 --> 10:12.890
+Lo que más influye se controla mejor.
+
+10:13.330 --> 10:16.171
+En un método normalizado
+usado dentro de su alcance,
+
+10:16.191 --> 10:18.293
+por lo general ya está estudiada.
+
+10:20.246 --> 10:21.569
+Tercera parte.
+
+10:22.004 --> 10:23.911
+Estimación de la incertidumbre.
+
+10:25.866 --> 10:28.208
+Todo resultado tiene una incertidumbre.
+
+10:28.655 --> 10:31.016
+Es un parámetro que expresa
+la dispersión de los valores
+
+10:31.036 --> 10:33.938
+que se pueden atribuir
+razonablemente a lo que se mide.
+
+10:34.390 --> 10:36.155
+No incluye las equivocaciones,
+
+10:36.175 --> 10:39.135
+como anotar mal un número
+o contaminar una muestra.
+
+10:39.575 --> 10:43.279
+Cuando se detectan, se corrige
+el dato o se repite la medida.
+
+10:45.216 --> 10:47.535
+Error e incertidumbre no son lo mismo.
+
+10:47.970 --> 10:49.553
+El error es un solo valor:
+
+10:49.573 --> 10:52.544
+la diferencia entre el resultado
+y el valor de referencia.
+
+10:52.995 --> 10:55.394
+Si se conoce, se puede corregir.
+
+10:55.834 --> 11:00.019
+La incertidumbre es un intervalo, y
+no se usa para corregir el resultado.
+
+11:01.946 --> 11:04.513
+El error aleatorio cambia
+de una medida a otra,
+
+11:04.533 --> 11:06.749
+y se reduce con más observaciones.
+
+11:07.196 --> 11:10.919
+El error sistemático se mantiene
+constante o varía de forma predecible,
+
+11:10.939 --> 11:13.269
+y no disminuye al repetir el ensayo.
+
+11:13.720 --> 11:17.012
+Por eso los efectos sistemáticos
+significativos se corrigen.
+
+11:18.966 --> 11:21.765
+La guía Eurachem la
+estima en cuatro pasos.
+
+11:22.212 --> 11:22.742
+Uno:
+
+11:22.762 --> 11:25.344
+especificar qué se mide y de qué depende.
+
+11:25.796 --> 11:26.440
+Dos:
+
+11:26.460 --> 11:28.859
+identificar las fuentes de incertidumbre.
+
+11:29.310 --> 11:29.942
+Tres:
+
+11:29.962 --> 11:32.830
+cuantificar cada una como
+desviación estándar.
+
+11:33.282 --> 11:33.880
+Cuatro:
+
+11:33.900 --> 11:36.791
+combinarlas y calcular la
+incertidumbre expandida.
+
+11:38.716 --> 11:41.138
+El primer paso define todo lo demás.
+
+11:41.585 --> 11:43.457
+No basta con decir azufre.
+
+11:43.897 --> 11:48.940
+Se especifica azufre total, en
+diésel, en mg/kg y con qué método.
+
+11:49.380 --> 11:52.325
+También se aclara si el resultado
+corresponde a la muestra recibida
+
+11:52.345 --> 11:55.866
+o a todo el tanque, porque en ese
+caso el muestreo también cuenta.
+
+11:57.826 --> 12:00.908
+Las fuentes típicas son el
+muestreo, el almacenamiento,
+
+12:00.928 --> 12:03.461
+los instrumentos, la
+pureza de los reactivos,
+
+12:03.481 --> 12:05.555
+las condiciones de medida, la muestra,
+
+12:05.575 --> 12:07.940
+el operador y los efectos aleatorios.
+
+12:08.387 --> 12:12.457
+Los datos de validación y de control
+de calidad ya reúnen muchas de ellas.
+
+12:14.416 --> 12:17.135
+Cada fuente se expresa
+como desviación estándar.
+
+12:17.571 --> 12:23.015
+Si el dato viene con 95 % de
+confianza, se divide para 1,96.
+
+12:23.466 --> 12:26.655
+Si solo hay límites, se
+divide para raíz de tres.
+
+12:27.106 --> 12:31.062
+Y si los valores extremos son poco
+probables, para raíz de seis.
+
+12:33.016 --> 12:34.923
+Para combinar hay dos reglas.
+
+12:35.370 --> 12:37.650
+Si el resultado sale de sumas y restas,
+
+12:37.670 --> 12:39.978
+se combinan las incertidumbres estándar.
+
+12:40.418 --> 12:43.832
+Si sale de multiplicar o dividir,
+se combinan las relativas,
+
+12:43.852 --> 12:46.732
+es decir, cada una dividida para su valor.
+
+12:47.183 --> 12:50.520
+En los dos casos se usa la raíz
+de la suma de los cuadrados.
+
+12:52.486 --> 12:56.464
+En este ejemplo de la guía,
+el resultado es 7,61.
+
+12:56.911 --> 13:01.932
+Las tres incertidumbres
+son 0,13, 0,05 y 0,22.
+
+13:02.383 --> 13:04.839
+Combinadas dan 0,26.
+
+13:05.291 --> 13:08.674
+No se suman directamente, y
+la mayor es la que más pesa.
+
+13:10.636 --> 13:13.390
+Por eso conviene atender
+primero la fuente mayor.
+
+13:13.825 --> 13:18.182
+Si la más pequeña baja a la
+mitad, el total sigue en 0,26.
+
+13:18.633 --> 13:22.646
+Si la mayor baja a la mitad,
+el total baja a 0,18.
+
+13:23.097 --> 13:24.661
+Ahí está la mejora.
+
+13:26.596 --> 13:28.453
+Un ejemplo con datos ficticios:
+
+13:28.473 --> 13:31.902
+azufre en diésel, 42 mg/kg.
+
+13:32.338 --> 13:35.195
+La precisión intermedia aporta 1,2.
+
+13:35.646 --> 13:37.862
+El sesgo aporta 0,8.
+
+13:38.302 --> 13:40.926
+Se combinan con la raíz de
+la suma de los cuadrados:
+
+13:40.946 --> 13:42.521
+1,44.
+
+13:42.961 --> 13:45.448
+Con un factor de cobertura
+de dos, la incertidumbre
+
+13:45.468 --> 13:49.171
+expandida es tres, con 95 % de confianza.
+
+13:51.126 --> 13:54.967
+El aporte del sesgo se obtiene con un
+material de referencia certificado.
+
+13:55.414 --> 13:57.500
+Se combinan la incertidumbre
+del certificado
+
+13:57.520 --> 13:59.599
+y la del promedio de los resultados.
+
+14:00.050 --> 14:05.963
+Con 0,5 del certificado y 0,4
+del promedio, el aporte es 0,64.
+
+14:07.906 --> 14:10.282
+El factor de cobertura suele ser dos.
+
+14:10.729 --> 14:13.254
+Con pocas observaciones
+puede quedar corto.
+
+14:13.694 --> 14:16.146
+Si domina una fuente
+con cinco repeticiones,
+
+14:16.166 --> 14:19.595
+hay cuatro grados de libertad
+y el factor sube a 2,8.
+
+14:20.035 --> 14:23.167
+Con tres repeticiones, sube a 4,3.
+
+14:25.116 --> 14:28.473
+Al informar, la incertidumbre rara
+vez necesita más de dos cifras
+
+14:28.493 --> 14:32.219
+significativas, y el resultado
+se redondea de acuerdo con ella.
+
+14:32.655 --> 14:35.603
+Muchos decimales no hacen
+más exacto un resultado.
+
+14:36.043 --> 14:38.912
+Junto al valor van la unidad
+y el factor de cobertura.
+
+14:40.866 --> 14:43.089
+Cuando el cliente pide una
+declaración de conformidad
+
+14:43.109 --> 14:46.653
+y no define la regla de decisión,
+se aplica la del laboratorio.
+
+14:47.100 --> 14:51.743
+Con un máximo de cincuenta, 42
+± 3 está dentro de tolerancia.
+
+14:52.194 --> 14:57.020
+48 ± 3 pasa en parte el límite, y
+se declara fuera de tolerancia.
+
+14:58.966 --> 15:01.685
+Con una especificación
+mínima se razona igual.
+
+15:02.121 --> 15:07.588
+Para un mínimo de cincuenta y uno,
+54 ± 1,2 está dentro de tolerancia.
+
+15:08.039 --> 15:13.929
+51,5 ± 1,2 baja en parte del mínimo,
+y se declara fuera de tolerancia.
+
+15:15.886 --> 15:17.174
+Cuarta parte.
+
+15:17.611 --> 15:18.774
+Metrología.
+
+15:20.886 --> 15:23.556
+En metrología, la base es la trazabilidad:
+
+15:23.576 --> 15:26.005
+el resultado se relaciona
+con una referencia mediante
+
+15:26.025 --> 15:29.386
+una cadena ininterrumpida y
+documentada de calibraciones.
+
+15:29.833 --> 15:32.205
+Del Sistema Internacional
+al patrón nacional,
+
+15:32.225 --> 15:33.808
+al laboratorio de calibración,
+
+15:33.828 --> 15:36.651
+al patrón de trabajo, al
+equipo y al resultado.
+
+15:37.090 --> 15:39.249
+Cada eslabón aporta incertidumbre.
+
+15:41.196 --> 15:43.522
+Para lograrla hay dos caminos habituales:
+
+15:43.542 --> 15:45.526
+calibrar con un laboratorio competente,
+
+15:45.546 --> 15:49.341
+o usar materiales de referencia
+certificados de un productor competente.
+
+15:49.788 --> 15:51.554
+Calibrar es establecer la relación entre
+
+15:51.574 --> 15:54.053
+lo que indica el equipo
+y el valor del patrón.
+
+15:54.504 --> 15:57.705
+Esa calibración vale mientras
+el equipo se mantenga estable.
+
+15:59.656 --> 16:01.494
+Tres palabras que se confunden.
+
+16:01.930 --> 16:04.725
+Calibrar es comparar con un
+patrón y conocer la relación,
+
+16:04.745 --> 16:06.034
+con su incertidumbre.
+
+16:06.474 --> 16:09.674
+Verificar es comprobar que el
+equipo cumple un requisito.
+
+16:10.114 --> 16:13.257
+Ajustar es intervenir el equipo
+para corregir lo que indica.
+
+16:13.697 --> 16:17.744
+Si hubo un ajuste, se informan los
+resultados de antes y de después.
+
+16:19.696 --> 16:22.698
+Un equipo se calibra cuando su
+exactitud o su incertidumbre afectan
+
+16:22.718 --> 16:26.227
+la validez del resultado, o cuando
+se necesita para la trazabilidad.
+
+16:26.674 --> 16:31.053
+El laboratorio mantiene un programa
+de calibración, el formato FO-03.
+
+16:31.505 --> 16:34.430
+Y cada equipo lleva una
+etiqueta que muestra su estado.
+
+16:36.376 --> 16:40.000
+El certificado de calibración
+se lee, no solo se archiva.
+
+16:40.435 --> 16:44.055
+Trae los resultados con su incertidumbre,
+las condiciones en que se hizo,
+
+16:44.075 --> 16:47.402
+la trazabilidad y los resultados
+antes y después de un ajuste.
+
+16:47.841 --> 16:49.710
+El intervalo hasta la próxima calibración
+
+16:49.730 --> 16:52.587
+lo define el laboratorio,
+no el certificado.
+
+16:54.526 --> 16:57.726
+Los datos del certificado se
+usan en el trabajo diario.
+
+16:58.173 --> 17:00.076
+En este ejemplo, el termómetro indica
+
+17:00.096 --> 17:03.640
+100,0 grados y la corrección es −0,3.
+
+17:04.091 --> 17:07.291
+La temperatura corregida es 99,7.
+
+17:07.743 --> 17:10.554
+Las correcciones se actualizan
+con cada calibración.
+
+17:12.506 --> 17:15.408
+También se comprueba que el
+equipo sirve para el ensayo.
+
+17:15.844 --> 17:20.029
+En este ejemplo, el método
+admite ± 0,5 grados.
+
+17:20.480 --> 17:24.642
+Si el error y la incertidumbre
+suman 0,4, el equipo es apto.
+
+17:25.082 --> 17:28.221
+Si suman 0,7, no es apto para ese ensayo,
+
+17:28.241 --> 17:30.297
+aunque su certificado esté vigente.
+
+17:32.236 --> 17:34.062
+Un ejemplo son las pesas.
+
+17:34.510 --> 17:38.004
+La norma ASTM E617 las ordena por clases,
+
+17:38.024 --> 17:40.709
+y cada una tiene un
+error máximo permitido.
+
+17:41.149 --> 17:46.123
+Para una pesa de cien gramos, la
+clase uno permite 0,25 miligramos.
+
+17:46.563 --> 17:48.996
+La clase cuatro, dos miligramos.
+
+17:49.448 --> 17:51.961
+Y la clase siete, cien miligramos.
+
+17:53.886 --> 17:57.254
+Entre una calibración y otra se
+hacen comprobaciones intermedias,
+
+17:57.274 --> 17:59.387
+con un patrón de verificación estable.
+
+17:59.822 --> 18:03.389
+Por ejemplo, pesar siempre la
+misma pesa y anotar el valor.
+
+18:03.840 --> 18:07.346
+Si se sale del criterio, el
+equipo se detiene en ese momento,
+
+18:07.366 --> 18:09.547
+sin esperar la próxima calibración.
+
+18:11.476 --> 18:15.420
+Entre calibraciones, el proceso se
+vigila con un gráfico de control.
+
+18:15.867 --> 18:20.212
+La norma ASTM E2587 usa
+límites de tres sigma.
+
+18:20.663 --> 18:23.738
+Un punto fuera de los límites
+señala una causa especial.
+
+18:24.189 --> 18:25.863
+Ocho puntos seguidos del mismo lado
+
+18:25.883 --> 18:28.362
+de la línea central también son una señal.
+
+18:30.316 --> 18:33.356
+El laboratorio usa varios
+materiales de referencia.
+
+18:33.803 --> 18:38.995
+El certificado, o MRC, trae valor,
+incertidumbre y trazabilidad.
+
+18:39.446 --> 18:42.429
+El MRS es el material
+de control de calidad.
+
+18:42.880 --> 18:45.817
+El MRI es el remanente
+de ensayos de aptitud.
+
+18:46.269 --> 18:49.961
+La etiqueta indica el valor, el
+lote y la fecha de caducidad.
+
+18:51.916 --> 18:55.708
+Si un equipo da resultados cuestionables,
+se rotula fuera de servicio,
+
+18:55.728 --> 18:59.134
+se aísla y se aplica el procedimiento
+de trabajo no conforme.
+
+18:59.581 --> 19:02.323
+Vuelve a usarse cuando se
+comprueba que funciona bien.
+
+19:04.276 --> 19:05.690
+Un caso completo.
+
+19:06.126 --> 19:08.067
+Llega una muestra de diésel.
+
+19:08.507 --> 19:11.707
+Se recibe, se revisa y
+se le asigna un código.
+
+19:12.147 --> 19:14.966
+Una persona autorizada
+aplica un método verificado,
+
+19:14.986 --> 19:16.946
+con equipos calibrados
+y con las condiciones
+
+19:16.966 --> 19:19.056
+ambientales dentro de los límites.
+
+19:21.006 --> 19:24.916
+El material de control de ese día queda
+dentro de los límites del gráfico.
+
+19:25.351 --> 19:30.086
+El resultado es 42 mg/kg, con
+una incertidumbre de tres.
+
+19:30.537 --> 19:34.080
+Antes de emitir el informe, se
+compara con la hoja de trabajo.
+
+19:36.036 --> 19:40.003
+El informe sale con método,
+fechas, unidades e incertidumbre.
+
+19:40.450 --> 19:42.353
+Y si alguien pregunta tiempo después,
+
+19:42.373 --> 19:44.860
+los registros permiten
+reconstruir cada paso:
+
+19:44.880 --> 19:48.801
+quién lo hizo, con qué equipo, con
+qué patrón y en qué condiciones.
+
+19:50.746 --> 19:52.924
+Equipos trazables, métodos validados
+
+19:52.944 --> 19:55.087
+o verificados e incertidumbre conocida:
+
+19:55.107 --> 19:58.158
+eso sostiene cada resultado
+que el laboratorio informa.
